@@ -4,7 +4,6 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-#crypto = { package = "crypto", git = "ssh://git@github.com/Entropy-Foundation/crypto.git", rev = "c24b238d81f3273bb06fd3b103d308cd9b94f5e1"}
 sha2 = "0.10.8"
 rand = "0.8.5"
 tokio = { version = "1.39.3", features = ["full"] }
