@@ -148,6 +148,12 @@ RUST_LOG=trace  ./target/release/key-recovery ...
 
 ---
 
+## 📄 License
+
+Apache-2.0
+
+---
+
 ## 🙌 Acknowledgments
 
 If you use ANARKey in academic work, please cite the repository and the social recovery component as **ANARKey**.
